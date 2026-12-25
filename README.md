@@ -1,9 +1,9 @@
-# Personal data in PDF files: find it, then really remove it
+# PII Redaction for PDF: find personal data, then really remove it
 
-[![CI](https://github.com/piotr-druzdzel/OpenAI-Search-PII-Prototyping/actions/workflows/ci.yml/badge.svg)](https://github.com/piotr-druzdzel/OpenAI-Search-PII-Prototyping/actions/workflows/ci.yml)
+[![CI](https://github.com/piotr-druzdzel/PII-Redaction-for-PDF/actions/workflows/ci.yml/badge.svg)](https://github.com/piotr-druzdzel/PII-Redaction-for-PDF/actions/workflows/ci.yml)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)
 
-**`pdfpii` finds names, addresses, contacts and identifiers in English and Polish PDF files and deletes them from the file, on your own machine, with open-source tools. Six detectors and two combinations of them are measured against each other, so you can see what each one misses.**
+**`pdfpii` finds names, addresses, contacts and identifiers in English and Polish PDF files and deletes them from the file, on your own machine. It is built on open models (GLiNER, GLiNER2, OpenAI Privacy Filter, DeTars), Presidio and rules with checksums. The six detectors and two combinations of them are measured against each other, so you can see what each one misses.**
 
 ![An invented invoice three times: as it is, with names, addresses, contacts and identifiers marked in the colour of their type, and with black boxes in their place.](images/hero.png)
 
