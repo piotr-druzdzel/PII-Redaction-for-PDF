@@ -1,0 +1,1235 @@
+{
+ "corpus": {
+  "documents": 144,
+  "pages": 144,
+  "items": 1968,
+  "items_by_kind": {
+   "PERSON": 1152,
+   "ADDRESS": 144,
+   "EMAIL": 168,
+   "PHONE": 168,
+   "BIRTH_DATE": 96,
+   "NATIONAL_ID": 60,
+   "TAX_ID": 36,
+   "BANK_ACCOUNT": 96,
+   "CARD": 48
+  },
+  "traps": 864
+ },
+ "detectors": {
+  "rules": {
+   "items_leaked": 0.6646,
+   "items_leaked_interval": [
+    0.6338,
+    0.6905
+   ],
+   "items_missed_completely": 0.6646,
+   "characters_leaked": 0.6195,
+   "ordinary_hidden": 0.0,
+   "ordinary_hidden_interval": [
+    0.0,
+    0.0
+   ],
+   "traps_hit": 0.0,
+   "precision": 1.0,
+   "right_type": 0.9985,
+   "by_kind": {
+    "PERSON": 1.0,
+    "ADDRESS": 1.0,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.125,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.679,
+     "ordinary_hidden": 0.0
+    },
+    "pl": {
+     "items_leaked": 0.6506,
+     "ordinary_hidden": 0.0
+    }
+   },
+   "by_template": {
+    "contract": 0.6875,
+    "e-mail-thread": 0.7059,
+    "hr-letter": 0.6429,
+    "invoice": 0.5333,
+    "medical-referral": 0.6296,
+    "support-ticket": 0.7143
+   }
+  },
+  "presidio": {
+   "items_leaked": 0.2226,
+   "items_leaked_interval": [
+    0.1709,
+    0.2783
+   ],
+   "items_missed_completely": 0.1209,
+   "characters_leaked": 0.1615,
+   "ordinary_hidden": 0.0479,
+   "ordinary_hidden_interval": [
+    0.0328,
+    0.064
+   ],
+   "traps_hit": 0.2141,
+   "precision": 0.8987,
+   "right_type": 0.963,
+   "by_kind": {
+    "PERSON": 0.1328,
+    "ADDRESS": 0.9861,
+    "EMAIL": 0.0,
+    "PHONE": 0.1429,
+    "BIRTH_DATE": 1.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.5278,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0833
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.2634,
+     "ordinary_hidden": 0.0584
+    },
+    "pl": {
+     "items_leaked": 0.1827,
+     "ordinary_hidden": 0.039
+    }
+   },
+   "by_template": {
+    "contract": 0.1823,
+    "e-mail-thread": 0.1078,
+    "hr-letter": 0.2083,
+    "invoice": 0.2389,
+    "medical-referral": 0.2932,
+    "support-ticket": 0.3452
+   },
+   "seconds_per_page": 0.0101
+  },
+  "gliner": {
+   "items_leaked": 0.1789,
+   "items_leaked_interval": [
+    0.1303,
+    0.2315
+   ],
+   "items_missed_completely": 0.1728,
+   "characters_leaked": 0.1325,
+   "ordinary_hidden": 0.0298,
+   "ordinary_hidden_interval": [
+    0.0201,
+    0.0416
+   ],
+   "traps_hit": 0.1134,
+   "precision": 0.9341,
+   "right_type": 0.9932,
+   "by_kind": {
+    "PERSON": 0.2413,
+    "ADDRESS": 0.0,
+    "EMAIL": 0.0,
+    "PHONE": 0.0119,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.1333,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.6667,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.2058,
+     "ordinary_hidden": 0.0394
+    },
+    "pl": {
+     "items_leaked": 0.1526,
+     "ordinary_hidden": 0.0217
+    }
+   },
+   "by_template": {
+    "contract": 0.0938,
+    "e-mail-thread": 0.3186,
+    "hr-letter": 0.1845,
+    "invoice": 0.1556,
+    "medical-referral": 0.1543,
+    "support-ticket": 0.1369
+   },
+   "seconds_per_page": 0.1168
+  },
+  "gliner2": {
+   "items_leaked": 0.0417,
+   "items_leaked_interval": [
+    0.019,
+    0.0692
+   ],
+   "items_missed_completely": 0.029,
+   "characters_leaked": 0.0293,
+   "ordinary_hidden": 0.0853,
+   "ordinary_hidden_interval": [
+    0.0536,
+    0.1168
+   ],
+   "traps_hit": 0.4491,
+   "precision": 0.852,
+   "right_type": 0.9916,
+   "by_kind": {
+    "PERSON": 0.0278,
+    "ADDRESS": 0.0347,
+    "EMAIL": 0.0,
+    "PHONE": 0.0179,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.5667,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0833,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0185,
+     "ordinary_hidden": 0.0957
+    },
+    "pl": {
+     "items_leaked": 0.0643,
+     "ordinary_hidden": 0.0765
+    }
+   },
+   "by_template": {
+    "contract": 0.0339,
+    "e-mail-thread": 0.027,
+    "hr-letter": 0.0357,
+    "invoice": 0.0667,
+    "medical-referral": 0.0926,
+    "support-ticket": 0.0119
+   },
+   "seconds_per_page": 0.1214
+  },
+  "privacy-filter": {
+   "items_leaked": 0.2104,
+   "items_leaked_interval": [
+    0.1687,
+    0.2592
+   ],
+   "items_missed_completely": 0.1651,
+   "characters_leaked": 0.1377,
+   "ordinary_hidden": 0.1082,
+   "ordinary_hidden_interval": [
+    0.0778,
+    0.136
+   ],
+   "traps_hit": 0.3194,
+   "precision": 0.8043,
+   "right_type": 0.9836,
+   "by_kind": {
+    "PERSON": 0.217,
+    "ADDRESS": 0.2083,
+    "EMAIL": 0.0,
+    "PHONE": 0.0476,
+    "BIRTH_DATE": 1.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.25,
+    "BANK_ACCOUNT": 0.2083,
+    "CARD": 0.0208
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.1512,
+     "ordinary_hidden": 0.0701
+    },
+    "pl": {
+     "items_leaked": 0.2681,
+     "ordinary_hidden": 0.1403
+    }
+   },
+   "by_template": {
+    "contract": 0.1224,
+    "e-mail-thread": 0.2819,
+    "hr-letter": 0.1964,
+    "invoice": 0.2944,
+    "medical-referral": 0.179,
+    "support-ticket": 0.2232
+   },
+   "seconds_per_page": 0.3003
+  },
+  "detars": {
+   "items_leaked": 0.0965,
+   "items_leaked_interval": [
+    0.0561,
+    0.1375
+   ],
+   "items_missed_completely": 0.0605,
+   "characters_leaked": 0.0474,
+   "ordinary_hidden": 0.1287,
+   "ordinary_hidden_interval": [
+    0.0824,
+    0.1771
+   ],
+   "traps_hit": 0.3391,
+   "precision": 0.8819,
+   "right_type": 0.8853,
+   "by_kind": {
+    "PERSON": 0.0747,
+    "ADDRESS": 0.0069,
+    "EMAIL": 0.0,
+    "PHONE": 0.0655,
+    "BIRTH_DATE": 0.8438,
+    "NATIONAL_ID": 0.1833,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0823,
+     "ordinary_hidden": 0.1531
+    },
+    "pl": {
+     "items_leaked": 0.1104,
+     "ordinary_hidden": 0.1081
+    }
+   },
+   "by_template": {
+    "contract": 0.099,
+    "e-mail-thread": 0.027,
+    "hr-letter": 0.0536,
+    "invoice": 0.0056,
+    "medical-referral": 0.1883,
+    "support-ticket": 0.1815
+   },
+   "seconds_per_page": 0.125
+  },
+  "hybrid": {
+   "items_leaked": 0.0295,
+   "items_leaked_interval": [
+    0.0084,
+    0.0552
+   ],
+   "items_missed_completely": 0.0279,
+   "characters_leaked": 0.0184,
+   "ordinary_hidden": 0.0048,
+   "ordinary_hidden_interval": [
+    0.0023,
+    0.0074
+   ],
+   "traps_hit": 0.022,
+   "precision": 0.9901,
+   "right_type": 0.9995,
+   "by_kind": {
+    "PERSON": 0.0503,
+    "ADDRESS": 0.0,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0319,
+     "ordinary_hidden": 0.0069
+    },
+    "pl": {
+     "items_leaked": 0.0271,
+     "ordinary_hidden": 0.003
+    }
+   },
+   "by_template": {
+    "contract": 0.0052,
+    "e-mail-thread": 0.0,
+    "hr-letter": 0.0685,
+    "invoice": 0.0056,
+    "medical-referral": 0.0031,
+    "support-ticket": 0.0923
+   },
+   "seconds_per_page": 0.1137
+  },
+  "hybrid-gliner2": {
+   "items_leaked": 0.0081,
+   "items_leaked_interval": [
+    0.0014,
+    0.0179
+   ],
+   "items_missed_completely": 0.0056,
+   "characters_leaked": 0.0055,
+   "ordinary_hidden": 0.0317,
+   "ordinary_hidden_interval": [
+    0.0191,
+    0.045
+   ],
+   "traps_hit": 0.1944,
+   "precision": 0.9346,
+   "right_type": 0.9985,
+   "by_kind": {
+    "PERSON": 0.0095,
+    "ADDRESS": 0.0347,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0123,
+     "ordinary_hidden": 0.0305
+    },
+    "pl": {
+     "items_leaked": 0.004,
+     "ordinary_hidden": 0.0327
+    }
+   },
+   "by_template": {
+    "contract": 0.0,
+    "e-mail-thread": 0.0,
+    "hr-letter": 0.0,
+    "invoice": 0.0222,
+    "medical-referral": 0.0062,
+    "support-ticket": 0.0298
+   },
+   "seconds_per_page": 0.1176
+  }
+ },
+ "more_leaked_than_the_hybrid": {
+  "rules": {
+   "difference": 0.6352,
+   "interval": [
+    0.6002,
+    0.6667
+   ]
+  },
+  "presidio": {
+   "difference": 0.1931,
+   "interval": [
+    0.1487,
+    0.2406
+   ]
+  },
+  "gliner": {
+   "difference": 0.1494,
+   "interval": [
+    0.0896,
+    0.2138
+   ]
+  },
+  "gliner2": {
+   "difference": 0.0122,
+   "interval": [
+    -0.024,
+    0.0494
+   ]
+  },
+  "privacy-filter": {
+   "difference": 0.1809,
+   "interval": [
+    0.1348,
+    0.2338
+   ]
+  },
+  "detars": {
+   "difference": 0.0671,
+   "interval": [
+    0.0287,
+    0.1086
+   ]
+  },
+  "hybrid-gliner2": {
+   "difference": -0.0213,
+   "interval": [
+    -0.0419,
+    -0.0016
+   ]
+  }
+ },
+ "leaks_of_the_hybrid": {
+  "items": 58,
+  "never_in_full": 31
+ },
+ "hybrid_per_model": {
+  "presidio": {
+   "items_leaked": 0.0889,
+   "items_leaked_interval": [
+    0.0748,
+    0.108
+   ],
+   "items_missed_completely": 0.0132,
+   "characters_leaked": 0.0825,
+   "ordinary_hidden": 0.0473,
+   "ordinary_hidden_interval": [
+    0.0247,
+    0.0762
+   ],
+   "traps_hit": 0.1782,
+   "precision": 0.9011,
+   "right_type": 0.9743,
+   "by_kind": {
+    "PERSON": 0.0269,
+    "ADDRESS": 1.0,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0988,
+     "ordinary_hidden": 0.0688
+    },
+    "pl": {
+     "items_leaked": 0.0793,
+     "ordinary_hidden": 0.0292
+    }
+   },
+   "by_template": {
+    "contract": 0.0677,
+    "e-mail-thread": 0.0809,
+    "hr-letter": 0.0714,
+    "invoice": 0.1667,
+    "medical-referral": 0.0895,
+    "support-ticket": 0.0982
+   }
+  },
+  "gliner": {
+   "items_leaked": 0.0295,
+   "items_leaked_interval": [
+    0.0084,
+    0.0552
+   ],
+   "items_missed_completely": 0.0279,
+   "characters_leaked": 0.0184,
+   "ordinary_hidden": 0.0048,
+   "ordinary_hidden_interval": [
+    0.0023,
+    0.0074
+   ],
+   "traps_hit": 0.022,
+   "precision": 0.9901,
+   "right_type": 0.9995,
+   "by_kind": {
+    "PERSON": 0.0503,
+    "ADDRESS": 0.0,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0319,
+     "ordinary_hidden": 0.0069
+    },
+    "pl": {
+     "items_leaked": 0.0271,
+     "ordinary_hidden": 0.003
+    }
+   },
+   "by_template": {
+    "contract": 0.0052,
+    "e-mail-thread": 0.0,
+    "hr-letter": 0.0685,
+    "invoice": 0.0056,
+    "medical-referral": 0.0031,
+    "support-ticket": 0.0923
+   }
+  },
+  "gliner2": {
+   "items_leaked": 0.0081,
+   "items_leaked_interval": [
+    0.0014,
+    0.0179
+   ],
+   "items_missed_completely": 0.0056,
+   "characters_leaked": 0.0055,
+   "ordinary_hidden": 0.0317,
+   "ordinary_hidden_interval": [
+    0.0191,
+    0.045
+   ],
+   "traps_hit": 0.1944,
+   "precision": 0.9346,
+   "right_type": 0.9985,
+   "by_kind": {
+    "PERSON": 0.0095,
+    "ADDRESS": 0.0347,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0123,
+     "ordinary_hidden": 0.0305
+    },
+    "pl": {
+     "items_leaked": 0.004,
+     "ordinary_hidden": 0.0327
+    }
+   },
+   "by_template": {
+    "contract": 0.0,
+    "e-mail-thread": 0.0,
+    "hr-letter": 0.0,
+    "invoice": 0.0222,
+    "medical-referral": 0.0062,
+    "support-ticket": 0.0298
+   }
+  },
+  "privacy-filter": {
+   "items_leaked": 0.0513,
+   "items_leaked_interval": [
+    0.0229,
+    0.0856
+   ],
+   "items_missed_completely": 0.034,
+   "characters_leaked": 0.0402,
+   "ordinary_hidden": 0.0655,
+   "ordinary_hidden_interval": [
+    0.041,
+    0.0907
+   ],
+   "traps_hit": 0.125,
+   "precision": 0.881,
+   "right_type": 0.9947,
+   "by_kind": {
+    "PERSON": 0.0608,
+    "ADDRESS": 0.2153,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0195,
+     "ordinary_hidden": 0.0279
+    },
+    "pl": {
+     "items_leaked": 0.0823,
+     "ordinary_hidden": 0.0972
+    }
+   },
+   "by_template": {
+    "contract": 0.0,
+    "e-mail-thread": 0.0637,
+    "hr-letter": 0.0327,
+    "invoice": 0.2056,
+    "medical-referral": 0.0123,
+    "support-ticket": 0.0685
+   }
+  },
+  "detars": {
+   "items_leaked": 0.0391,
+   "items_leaked_interval": [
+    0.0134,
+    0.0717
+   ],
+   "items_missed_completely": 0.0376,
+   "characters_leaked": 0.0282,
+   "ordinary_hidden": 0.0494,
+   "ordinary_hidden_interval": [
+    0.017,
+    0.0902
+   ],
+   "traps_hit": 0.0602,
+   "precision": 0.9748,
+   "right_type": 0.925,
+   "by_kind": {
+    "PERSON": 0.0642,
+    "ADDRESS": 0.0069,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0208,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0257,
+     "ordinary_hidden": 0.0685
+    },
+    "pl": {
+     "items_leaked": 0.0522,
+     "ordinary_hidden": 0.0333
+    }
+   },
+   "by_template": {
+    "contract": 0.0,
+    "e-mail-thread": 0.0662,
+    "hr-letter": 0.0119,
+    "invoice": 0.0333,
+    "medical-referral": 0.0185,
+    "support-ticket": 0.1012
+   }
+  }
+ },
+ "layers": {
+  "model alone": {
+   "items_leaked": 0.3318,
+   "items_leaked_interval": [
+    0.2629,
+    0.405
+   ],
+   "items_missed_completely": 0.3303,
+   "characters_leaked": 0.2945,
+   "ordinary_hidden": 0.0064,
+   "ordinary_hidden_interval": [
+    0.0027,
+    0.011
+   ],
+   "traps_hit": 0.022,
+   "precision": 0.9851,
+   "right_type": 0.9962,
+   "by_kind": {
+    "PERSON": 0.3924,
+    "ADDRESS": 0.0,
+    "EMAIL": 0.381,
+    "PHONE": 0.0595,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.3333,
+    "TAX_ID": 0.3333,
+    "BANK_ACCOUNT": 0.9896,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.3374,
+     "ordinary_hidden": 0.0123
+    },
+    "pl": {
+     "items_leaked": 0.3263,
+     "ordinary_hidden": 0.0014
+    }
+   },
+   "by_template": {
+    "contract": 0.2578,
+    "e-mail-thread": 0.5196,
+    "hr-letter": 0.372,
+    "invoice": 0.4111,
+    "medical-referral": 0.2469,
+    "support-ticket": 0.1875
+   }
+  },
+  "+ rules with checksums": {
+   "items_leaked": 0.2297,
+   "items_leaked_interval": [
+    0.1868,
+    0.2688
+   ],
+   "items_missed_completely": 0.2282,
+   "characters_leaked": 0.1402,
+   "ordinary_hidden": 0.0031,
+   "ordinary_hidden_interval": [
+    0.0009,
+    0.0057
+   ],
+   "traps_hit": 0.0081,
+   "precision": 0.9945,
+   "right_type": 0.9993,
+   "by_kind": {
+    "PERSON": 0.3924,
+    "ADDRESS": 0.0,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.2418,
+     "ordinary_hidden": 0.0051
+    },
+    "pl": {
+     "items_leaked": 0.2179,
+     "ordinary_hidden": 0.0014
+    }
+   },
+   "by_template": {
+    "contract": 0.1979,
+    "e-mail-thread": 0.3333,
+    "hr-letter": 0.2411,
+    "invoice": 0.0889,
+    "medical-referral": 0.2469,
+    "support-ticket": 0.1875
+   }
+  },
+  "+ repeated values": {
+   "items_leaked": 0.2236,
+   "items_leaked_interval": [
+    0.1822,
+    0.2625
+   ],
+   "items_missed_completely": 0.2221,
+   "characters_leaked": 0.135,
+   "ordinary_hidden": 0.0031,
+   "ordinary_hidden_interval": [
+    0.0009,
+    0.0057
+   ],
+   "traps_hit": 0.0081,
+   "precision": 0.9946,
+   "right_type": 0.9993,
+   "by_kind": {
+    "PERSON": 0.3819,
+    "ADDRESS": 0.0,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.2325,
+     "ordinary_hidden": 0.0051
+    },
+    "pl": {
+     "items_leaked": 0.2149,
+     "ordinary_hidden": 0.0014
+    }
+   },
+   "by_template": {
+    "contract": 0.1979,
+    "e-mail-thread": 0.3235,
+    "hr-letter": 0.2262,
+    "invoice": 0.0889,
+    "medical-referral": 0.2469,
+    "support-ticket": 0.1786
+   }
+  },
+  "+ parts of full names": {
+   "items_leaked": 0.0295,
+   "items_leaked_interval": [
+    0.0084,
+    0.0552
+   ],
+   "items_missed_completely": 0.0279,
+   "characters_leaked": 0.0184,
+   "ordinary_hidden": 0.0048,
+   "ordinary_hidden_interval": [
+    0.0023,
+    0.0074
+   ],
+   "traps_hit": 0.022,
+   "precision": 0.9901,
+   "right_type": 0.9995,
+   "by_kind": {
+    "PERSON": 0.0503,
+    "ADDRESS": 0.0,
+    "EMAIL": 0.0,
+    "PHONE": 0.0,
+    "BIRTH_DATE": 0.0,
+    "NATIONAL_ID": 0.0,
+    "TAX_ID": 0.0,
+    "BANK_ACCOUNT": 0.0,
+    "CARD": 0.0
+   },
+   "by_language": {
+    "en": {
+     "items_leaked": 0.0319,
+     "ordinary_hidden": 0.0069
+    },
+    "pl": {
+     "items_leaked": 0.0271,
+     "ordinary_hidden": 0.003
+    }
+   },
+   "by_template": {
+    "contract": 0.0052,
+    "e-mail-thread": 0.0,
+    "hr-letter": 0.0685,
+    "invoice": 0.0056,
+    "medical-referral": 0.0031,
+    "support-ticket": 0.0923
+   }
+  }
+ },
+ "curves": {
+  "presidio": [
+   {
+    "threshold": 0.05,
+    "items_leaked": 0.2226,
+    "ordinary_hidden": 0.0479
+   },
+   {
+    "threshold": 0.1,
+    "items_leaked": 0.2226,
+    "ordinary_hidden": 0.0479
+   },
+   {
+    "threshold": 0.2,
+    "items_leaked": 0.2226,
+    "ordinary_hidden": 0.0479
+   },
+   {
+    "threshold": 0.3,
+    "items_leaked": 0.2226,
+    "ordinary_hidden": 0.0479
+   },
+   {
+    "threshold": 0.4,
+    "items_leaked": 0.2226,
+    "ordinary_hidden": 0.0479
+   },
+   {
+    "threshold": 0.5,
+    "items_leaked": 0.2795,
+    "ordinary_hidden": 0.0419
+   },
+   {
+    "threshold": 0.6,
+    "items_leaked": 0.2795,
+    "ordinary_hidden": 0.0419
+   },
+   {
+    "threshold": 0.7,
+    "items_leaked": 0.2795,
+    "ordinary_hidden": 0.0419
+   },
+   {
+    "threshold": 0.8,
+    "items_leaked": 0.3049,
+    "ordinary_hidden": 0.0411
+   },
+   {
+    "threshold": 0.9,
+    "items_leaked": 0.813,
+    "ordinary_hidden": 0.0
+   }
+  ],
+  "gliner": [
+   {
+    "threshold": 0.05,
+    "items_leaked": 0.1789,
+    "ordinary_hidden": 0.0298
+   },
+   {
+    "threshold": 0.1,
+    "items_leaked": 0.2129,
+    "ordinary_hidden": 0.0206
+   },
+   {
+    "threshold": 0.2,
+    "items_leaked": 0.248,
+    "ordinary_hidden": 0.0125
+   },
+   {
+    "threshold": 0.3,
+    "items_leaked": 0.2739,
+    "ordinary_hidden": 0.0093
+   },
+   {
+    "threshold": 0.4,
+    "items_leaked": 0.2978,
+    "ordinary_hidden": 0.008
+   },
+   {
+    "threshold": 0.5,
+    "items_leaked": 0.3191,
+    "ordinary_hidden": 0.0071
+   },
+   {
+    "threshold": 0.6,
+    "items_leaked": 0.3435,
+    "ordinary_hidden": 0.0053
+   },
+   {
+    "threshold": 0.7,
+    "items_leaked": 0.3847,
+    "ordinary_hidden": 0.0045
+   },
+   {
+    "threshold": 0.8,
+    "items_leaked": 0.4329,
+    "ordinary_hidden": 0.0022
+   },
+   {
+    "threshold": 0.9,
+    "items_leaked": 0.5137,
+    "ordinary_hidden": 0.0004
+   }
+  ],
+  "gliner2": [
+   {
+    "threshold": 0.05,
+    "items_leaked": 0.0061,
+    "ordinary_hidden": 0.1632
+   },
+   {
+    "threshold": 0.1,
+    "items_leaked": 0.0183,
+    "ordinary_hidden": 0.1317
+   },
+   {
+    "threshold": 0.2,
+    "items_leaked": 0.0295,
+    "ordinary_hidden": 0.1007
+   },
+   {
+    "threshold": 0.3,
+    "items_leaked": 0.0417,
+    "ordinary_hidden": 0.0853
+   },
+   {
+    "threshold": 0.4,
+    "items_leaked": 0.0483,
+    "ordinary_hidden": 0.0714
+   },
+   {
+    "threshold": 0.5,
+    "items_leaked": 0.06,
+    "ordinary_hidden": 0.0599
+   },
+   {
+    "threshold": 0.6,
+    "items_leaked": 0.0762,
+    "ordinary_hidden": 0.0521
+   },
+   {
+    "threshold": 0.7,
+    "items_leaked": 0.0986,
+    "ordinary_hidden": 0.0458
+   },
+   {
+    "threshold": 0.8,
+    "items_leaked": 0.127,
+    "ordinary_hidden": 0.0395
+   },
+   {
+    "threshold": 0.9,
+    "items_leaked": 0.1956,
+    "ordinary_hidden": 0.03
+   }
+  ],
+  "privacy-filter": [
+   {
+    "threshold": 0.05,
+    "items_leaked": 0.2104,
+    "ordinary_hidden": 0.1082
+   },
+   {
+    "threshold": 0.1,
+    "items_leaked": 0.2256,
+    "ordinary_hidden": 0.1017
+   },
+   {
+    "threshold": 0.2,
+    "items_leaked": 0.2388,
+    "ordinary_hidden": 0.0944
+   },
+   {
+    "threshold": 0.3,
+    "items_leaked": 0.249,
+    "ordinary_hidden": 0.0911
+   },
+   {
+    "threshold": 0.4,
+    "items_leaked": 0.2551,
+    "ordinary_hidden": 0.0881
+   },
+   {
+    "threshold": 0.5,
+    "items_leaked": 0.2622,
+    "ordinary_hidden": 0.0848
+   },
+   {
+    "threshold": 0.6,
+    "items_leaked": 0.2708,
+    "ordinary_hidden": 0.0821
+   },
+   {
+    "threshold": 0.7,
+    "items_leaked": 0.282,
+    "ordinary_hidden": 0.0794
+   },
+   {
+    "threshold": 0.8,
+    "items_leaked": 0.2907,
+    "ordinary_hidden": 0.0762
+   },
+   {
+    "threshold": 0.9,
+    "items_leaked": 0.313,
+    "ordinary_hidden": 0.0711
+   }
+  ],
+  "detars": [
+   {
+    "threshold": 0.05,
+    "items_leaked": 0.0544,
+    "ordinary_hidden": 0.1861
+   },
+   {
+    "threshold": 0.1,
+    "items_leaked": 0.0655,
+    "ordinary_hidden": 0.1603
+   },
+   {
+    "threshold": 0.2,
+    "items_leaked": 0.0828,
+    "ordinary_hidden": 0.14
+   },
+   {
+    "threshold": 0.3,
+    "items_leaked": 0.0884,
+    "ordinary_hidden": 0.1357
+   },
+   {
+    "threshold": 0.4,
+    "items_leaked": 0.0965,
+    "ordinary_hidden": 0.1287
+   },
+   {
+    "threshold": 0.5,
+    "items_leaked": 0.1052,
+    "ordinary_hidden": 0.1204
+   },
+   {
+    "threshold": 0.6,
+    "items_leaked": 0.1174,
+    "ordinary_hidden": 0.1136
+   },
+   {
+    "threshold": 0.7,
+    "items_leaked": 0.1413,
+    "ordinary_hidden": 0.1081
+   },
+   {
+    "threshold": 0.8,
+    "items_leaked": 0.1707,
+    "ordinary_hidden": 0.1001
+   },
+   {
+    "threshold": 0.9,
+    "items_leaked": 0.2485,
+    "ordinary_hidden": 0.0919
+   }
+  ],
+  "hybrid": [
+   {
+    "threshold": 0.05,
+    "items_leaked": 0.0127,
+    "ordinary_hidden": 0.0125
+   },
+   {
+    "threshold": 0.1,
+    "items_leaked": 0.0158,
+    "ordinary_hidden": 0.009
+   },
+   {
+    "threshold": 0.2,
+    "items_leaked": 0.0168,
+    "ordinary_hidden": 0.0062
+   },
+   {
+    "threshold": 0.3,
+    "items_leaked": 0.0208,
+    "ordinary_hidden": 0.0057
+   },
+   {
+    "threshold": 0.4,
+    "items_leaked": 0.0264,
+    "ordinary_hidden": 0.0053
+   },
+   {
+    "threshold": 0.5,
+    "items_leaked": 0.0295,
+    "ordinary_hidden": 0.0048
+   },
+   {
+    "threshold": 0.6,
+    "items_leaked": 0.0376,
+    "ordinary_hidden": 0.0034
+   },
+   {
+    "threshold": 0.7,
+    "items_leaked": 0.0539,
+    "ordinary_hidden": 0.0024
+   },
+   {
+    "threshold": 0.8,
+    "items_leaked": 0.0828,
+    "ordinary_hidden": 0.0022
+   },
+   {
+    "threshold": 0.9,
+    "items_leaked": 0.125,
+    "ordinary_hidden": 0.0021
+   }
+  ],
+  "hybrid-gliner2": [
+   {
+    "threshold": 0.05,
+    "items_leaked": 0.0015,
+    "ordinary_hidden": 0.0627
+   },
+   {
+    "threshold": 0.1,
+    "items_leaked": 0.0025,
+    "ordinary_hidden": 0.0543
+   },
+   {
+    "threshold": 0.2,
+    "items_leaked": 0.0041,
+    "ordinary_hidden": 0.0421
+   },
+   {
+    "threshold": 0.3,
+    "items_leaked": 0.0051,
+    "ordinary_hidden": 0.0361
+   },
+   {
+    "threshold": 0.4,
+    "items_leaked": 0.0081,
+    "ordinary_hidden": 0.0317
+   },
+   {
+    "threshold": 0.5,
+    "items_leaked": 0.0137,
+    "ordinary_hidden": 0.029
+   },
+   {
+    "threshold": 0.6,
+    "items_leaked": 0.0208,
+    "ordinary_hidden": 0.0261
+   },
+   {
+    "threshold": 0.7,
+    "items_leaked": 0.0422,
+    "ordinary_hidden": 0.0241
+   },
+   {
+    "threshold": 0.8,
+    "items_leaked": 0.0625,
+    "ordinary_hidden": 0.02
+   },
+   {
+    "threshold": 0.9,
+    "items_leaked": 0.1128,
+    "ordinary_hidden": 0.0145
+   }
+  ]
+ }
+}

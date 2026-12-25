@@ -1,0 +1,135 @@
+{
+ "documents": 60,
+ "settings_tried": 920,
+ "rules": {
+  "items_leaked": 0.5971,
+  "characters_leaked": 0.5601,
+  "ordinary_hidden": 0.0,
+  "cost": 0.5601
+ },
+ "chosen": {
+  "presidio": {
+   "detector": "presidio",
+   "model": "presidio",
+   "labels": "default",
+   "join_lines": true,
+   "threshold": 0.05,
+   "items_leaked": 0.1914,
+   "characters_leaked": 0.1456,
+   "ordinary_hidden": 0.0611,
+   "cost": 0.2068
+  },
+  "gliner": {
+   "detector": "gliner",
+   "model": "gliner",
+   "labels": "core, first and last name, city, organisation",
+   "join_lines": false,
+   "threshold": 0.05,
+   "items_leaked": 0.1511,
+   "characters_leaked": 0.1111,
+   "ordinary_hidden": 0.0295,
+   "cost": 0.1405
+  },
+  "gliner2": {
+   "detector": "gliner2",
+   "model": "gliner2",
+   "labels": "core, first and last name, city, organisation",
+   "join_lines": false,
+   "threshold": 0.3,
+   "items_leaked": 0.0317,
+   "characters_leaked": 0.0182,
+   "ordinary_hidden": 0.0495,
+   "cost": 0.0677
+  },
+  "privacy-filter": {
+   "detector": "privacy-filter",
+   "model": "privacy-filter",
+   "labels": "without dates",
+   "join_lines": false,
+   "threshold": 0.05,
+   "items_leaked": 0.1698,
+   "characters_leaked": 0.1047,
+   "ordinary_hidden": 0.1459,
+   "cost": 0.2506
+  },
+  "detars": {
+   "detector": "detars",
+   "model": "detars",
+   "labels": "core, first and last name, city",
+   "join_lines": false,
+   "threshold": 0.4,
+   "items_leaked": 0.0676,
+   "characters_leaked": 0.027,
+   "ordinary_hidden": 0.1062,
+   "cost": 0.1332
+  },
+  "hybrid": {
+   "detector": "hybrid",
+   "model": "gliner",
+   "labels": "core",
+   "join_lines": false,
+   "threshold": 0.5,
+   "items_leaked": 0.0014,
+   "characters_leaked": 0.0039,
+   "ordinary_hidden": 0.0027,
+   "cost": 0.0066
+  }
+ },
+ "best_hybrid_per_model": {
+  "presidio": {
+   "detector": "hybrid",
+   "model": "presidio",
+   "labels": "default",
+   "join_lines": false,
+   "threshold": 0.8,
+   "items_leaked": 0.1065,
+   "characters_leaked": 0.0932,
+   "ordinary_hidden": 0.0465,
+   "cost": 0.1397
+  },
+  "gliner": {
+   "detector": "hybrid",
+   "model": "gliner",
+   "labels": "core",
+   "join_lines": false,
+   "threshold": 0.5,
+   "items_leaked": 0.0014,
+   "characters_leaked": 0.0039,
+   "ordinary_hidden": 0.0027,
+   "cost": 0.0066
+  },
+  "gliner2": {
+   "detector": "hybrid",
+   "model": "gliner2",
+   "labels": "core, city",
+   "join_lines": false,
+   "threshold": 0.4,
+   "items_leaked": 0.0014,
+   "characters_leaked": 0.001,
+   "ordinary_hidden": 0.0171,
+   "cost": 0.018
+  },
+  "privacy-filter": {
+   "detector": "hybrid",
+   "model": "privacy-filter",
+   "labels": "without dates",
+   "join_lines": false,
+   "threshold": 0.05,
+   "items_leaked": 0.0446,
+   "characters_leaked": 0.0394,
+   "ordinary_hidden": 0.0735,
+   "cost": 0.1129
+  },
+  "detars": {
+   "detector": "hybrid",
+   "model": "detars",
+   "labels": "core, organisation",
+   "join_lines": false,
+   "threshold": 0.9,
+   "items_leaked": 0.0144,
+   "characters_leaked": 0.0099,
+   "ordinary_hidden": 0.0291,
+   "cost": 0.039
+  }
+ }
+}

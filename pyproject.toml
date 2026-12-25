@@ -1,0 +1,76 @@
+[project]
+name = "pdfpii"
+version = "2.0.0"
+description = "Find and really remove personal data in PDF files, on your own machine, with open-source tools."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Piotr Drużdżel" }]
+requires-python = ">=3.12"
+dependencies = [
+    "faker>=40.83.0",
+    "numpy>=2.4.0",
+    "pymupdf>=1.28.2,<2",
+    "pymupdf-fonts>=1.0.5",
+    "pypdfium2>=5.16.0",
+]
+
+[project.scripts]
+pdfpii = "pdfpii.cli:main"
+
+[project.optional-dependencies]
+models = [
+    "en-core-web-lg",
+    "gliner>=0.2.31",
+    "gliner2[local]>=2.2.2",
+    "pl-core-news-lg",
+    "presidio-analyzer>=2.2.366",
+    "protobuf>=6.33.0", # reads the tokenizer of GLiNER's encoder
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.17,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.uv.sources]
+en-core-web-lg = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl" }
+pl-core-news-lg = { url = "https://github.com/explosion/spacy-models/releases/download/pl_core_news_lg-3.8.0/pl_core_news_lg-3.8.0-py3-none-any.whl" }
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "C4", "NPY", "PD", "RUF"]
+allowed-confusables = ["–", "’"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/pdfpii/synth/*.py" = ["E501"] # lists of names and prose
+
+[tool.mypy]
+strict = true
+files = ["src", "tests", "scripts"]
+
+[[tool.mypy.overrides]]
+module = [
+    "gliner.*", "gliner2.*", "huggingface_hub.*", "matplotlib.*", "phonenumbers.*",
+    "presidio_analyzer.*", "pymupdf.*", "pypdfium2.*", "torch.*", "transformers.*",
+]
+ignore_missing_imports = true
+follow_imports = "skip"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
+addopts = "-ra --strict-markers"
+filterwarnings = ["ignore:builtin type .*:DeprecationWarning"]

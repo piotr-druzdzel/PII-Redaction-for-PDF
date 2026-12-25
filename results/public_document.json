@@ -1,0 +1,200 @@
+{
+ "pages": {
+  "en": 102,
+  "pl": 102
+ },
+ "detectors": {
+  "rules": {
+   "en": {
+    "findings": 0,
+    "findings_by_kind": {},
+    "ordinary_hidden": 0.0,
+    "signatories_hidden": 0
+   },
+   "pl": {
+    "findings": 0,
+    "findings_by_kind": {},
+    "ordinary_hidden": 0.0,
+    "signatories_hidden": 0
+   }
+  },
+  "presidio": {
+   "en": {
+    "findings": 36,
+    "findings_by_kind": {
+     "ADDRESS": 16,
+     "PHONE": 17,
+     "PERSON": 3
+    },
+    "ordinary_hidden": 0.00106,
+    "signatories_hidden": 2
+   },
+   "pl": {
+    "findings": 111,
+    "findings_by_kind": {
+     "PERSON": 60,
+     "ADDRESS": 34,
+     "PHONE": 17
+    },
+    "ordinary_hidden": 0.00163,
+    "signatories_hidden": 1
+   }
+  },
+  "gliner": {
+   "en": {
+    "findings": 1207,
+    "findings_by_kind": {
+     "PERSON": 1172,
+     "ADDRESS": 19,
+     "PHONE": 7,
+     "EMAIL": 6,
+     "TAX_ID": 2,
+     "BIRTH_DATE": 1
+    },
+    "ordinary_hidden": 0.06342,
+    "signatories_hidden": 2
+   },
+   "pl": {
+    "findings": 1238,
+    "findings_by_kind": {
+     "PERSON": 1170,
+     "PHONE": 8,
+     "EMAIL": 6,
+     "ADDRESS": 51,
+     "TAX_ID": 1,
+     "BIRTH_DATE": 1,
+     "NATIONAL_ID": 1
+    },
+    "ordinary_hidden": 0.06112,
+    "signatories_hidden": 2
+   }
+  },
+  "gliner2": {
+   "en": {
+    "findings": 829,
+    "findings_by_kind": {
+     "PERSON": 724,
+     "BIRTH_DATE": 51,
+     "ADDRESS": 38,
+     "PHONE": 4,
+     "EMAIL": 6,
+     "TAX_ID": 2,
+     "NATIONAL_ID": 4
+    },
+    "ordinary_hidden": 0.02967,
+    "signatories_hidden": 2
+   },
+   "pl": {
+    "findings": 422,
+    "findings_by_kind": {
+     "PERSON": 254,
+     "BIRTH_DATE": 76,
+     "NATIONAL_ID": 20,
+     "ADDRESS": 48,
+     "PHONE": 4,
+     "EMAIL": 6,
+     "TAX_ID": 14
+    },
+    "ordinary_hidden": 0.01162,
+    "signatories_hidden": 2
+   }
+  },
+  "privacy-filter": {
+   "en": {
+    "findings": 0,
+    "findings_by_kind": {},
+    "ordinary_hidden": 0.0,
+    "signatories_hidden": 2
+   },
+   "pl": {
+    "findings": 19,
+    "findings_by_kind": {
+     "ADDRESS": 9,
+     "BANK_ACCOUNT": 3,
+     "PERSON": 7
+    },
+    "ordinary_hidden": 0.00031,
+    "signatories_hidden": 0
+   }
+  },
+  "detars": {
+   "en": {
+    "findings": 122,
+    "findings_by_kind": {
+     "NATIONAL_ID": 62,
+     "PERSON": 45,
+     "BIRTH_DATE": 9,
+     "PHONE": 2,
+     "TAX_ID": 1,
+     "EMAIL": 2,
+     "ADDRESS": 1
+    },
+    "ordinary_hidden": 0.00532,
+    "signatories_hidden": 2
+   },
+   "pl": {
+    "findings": 148,
+    "findings_by_kind": {
+     "NATIONAL_ID": 103,
+     "PERSON": 22,
+     "BIRTH_DATE": 20,
+     "TAX_ID": 1,
+     "EMAIL": 1,
+     "ADDRESS": 1
+    },
+    "ordinary_hidden": 0.00633,
+    "signatories_hidden": 2
+   }
+  },
+  "hybrid": {
+   "en": {
+    "findings": 2320,
+    "findings_by_kind": {
+     "PERSON": 2280,
+     "ADDRESS": 33,
+     "PHONE": 4,
+     "EMAIL": 3
+    },
+    "ordinary_hidden": 0.07878,
+    "signatories_hidden": 2
+   },
+   "pl": {
+    "findings": 1822,
+    "findings_by_kind": {
+     "PERSON": 1802,
+     "PHONE": 4,
+     "EMAIL": 2,
+     "ADDRESS": 14
+    },
+    "ordinary_hidden": 0.05045,
+    "signatories_hidden": 2
+   }
+  },
+  "hybrid-gliner2": {
+   "en": {
+    "findings": 2358,
+    "findings_by_kind": {
+     "PERSON": 2183,
+     "BIRTH_DATE": 125,
+     "ADDRESS": 40,
+     "PHONE": 4,
+     "EMAIL": 6
+    },
+    "ordinary_hidden": 0.06575,
+    "signatories_hidden": 2
+   },
+   "pl": {
+    "findings": 862,
+    "findings_by_kind": {
+     "PERSON": 692,
+     "BIRTH_DATE": 111,
+     "ADDRESS": 49,
+     "PHONE": 4,
+     "EMAIL": 6
+    },
+    "ordinary_hidden": 0.02098,
+    "signatories_hidden": 2
+   }
+  }
+ }
+}
