@@ -82,17 +82,18 @@ With `--style pseudonym` a reader, or a language model, can still follow who did
 ## Method
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
 flowchart LR
-    A["PDF file"] --> B["Read all text, hidden layers,<br/>forms and comments included"]
-    B --> C["Rules: patterns<br/>and checksums"]
-    B --> D["Model: names, addresses,<br/>dates of birth"]
-    C --> E["Merge, then find repeated values<br/>and parts of full names"]
-    D --> E
-    E --> F["Delete characters and pixels,<br/>strip metadata and attachments"]
-    F --> G{"Can two libraries<br/>still read a value?"}
-    G -- yes --> H["Error, no file"]
-    G -- no --> I["Redacted PDF"]
-    I --> J["A person reads it"]
+    A["PDF file<br/>read all text,<br/>hidden layers,<br/>forms, comments"] --> B["Rules: patterns<br/>and checksums"]
+    A --> C["Model: names,<br/>addresses, dates<br/>of birth"]
+    B --> D["Merge, then find<br/>repeated values<br/>and parts of<br/>full names"]
+    C --> D
+    D --> E["Delete characters<br/>and pixels, strip<br/>metadata and<br/>attachments"]
+    E --> F{"Can two<br/>libraries still<br/>read a value?"}
+    F -- no --> G["Redacted PDF<br/>for a person<br/>to read"]
+    F -- yes --> H["Error, no file"]
+    G & H ~~~ pad["...................."]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 | | |
